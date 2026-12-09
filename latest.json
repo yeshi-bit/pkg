@@ -1,8 +1,8 @@
 {
-    "versionCode":  35,
-    "versionName":  "2.22",
+    "versionCode":  36,
+    "versionName":  "2.23",
     "apk":  "https://gh-proxy.com/https://raw.githubusercontent.com/yeshi-bit/pkg/main/app-latest.apk",
     "apkMirror":  "https://raw.githubusercontent.com/yeshi-bit/pkg/main/app-latest.apk",
-    "notes":  "精简提示文案；移除说明性文字",
-    "updatedAt":  "2026-12-09 18:37:16"
+    "notes":  "副标题名梗池更新；按钮与说明精简",
+    "updatedAt":  "2026-12-09 18:49:24"
 }
