@@ -1,8 +1,8 @@
 {
-    "versionCode":  33,
-    "versionName":  "2.20",
-    "apk":  "https://gh-proxy.com/https://raw.githubusercontent.com/yeshi-bit/sunrun/main/app-latest.apk",
-    "apkMirror":  "https://raw.githubusercontent.com/yeshi-bit/sunrun/main/app-latest.apk",
-    "notes":  "界面优化与稳定性修复",
-    "updatedAt":  "2026-12-09 18:26:21"
+    "versionCode":  34,
+    "versionName":  "2.21",
+    "apk":  "https://gh-proxy.com/https://raw.githubusercontent.com/yeshi-bit/pkg/main/app-latest.apk",
+    "apkMirror":  "https://raw.githubusercontent.com/yeshi-bit/pkg/main/app-latest.apk",
+    "notes":  "内嵌在线更新；界面与稳定性修复",
+    "updatedAt":  "2026-12-09 18:30:57"
 }
