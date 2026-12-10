@@ -1,8 +1,8 @@
 {
-    "versionCode":  36,
-    "versionName":  "2.23",
+    "updatedAt":  "2026-12-10 22:56:02",
     "apk":  "https://gh-proxy.com/https://raw.githubusercontent.com/yeshi-bit/pkg/main/app-latest.apk",
+    "versionName":  "2.24",
+    "versionCode":  37,
     "apkMirror":  "https://raw.githubusercontent.com/yeshi-bit/pkg/main/app-latest.apk",
-    "notes":  "副标题名梗池更新；按钮与说明精简",
-    "updatedAt":  "2026-12-09 18:49:24"
+    "notes":  "轨迹规整化 + 多圈换道带"
 }
